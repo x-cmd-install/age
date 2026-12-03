@@ -44,40 +44,49 @@ Lowest-scoring checks:
 
 - **Latest**: `v1.4.0` (2026-12-01)
 - **Last commit**: 2026-12-01
-- **Assets in release**: 9
+- **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 24,595 · **Forks**: 696 · **Open issues**: 246 · **Contributors**: 68
+- **Stars**: 24,624 · **Forks**: 697 · **Open issues**: 247 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 94 · **Open PRs**: 9 · **Closed issues**: 228 · **Open issues**: 18 · **Commits**: 451
+- **Releases**: 20 · **Merged PRs**: 94 · **Open PRs**: 9 · **Closed issues**: 229 · **Open issues**: 18 · **Commits**: 451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 2 | 1 | 5 | 4 | 19 |
-| last60d | 2026-10-02 | 1 | 3 | 2 | 6 | 5 | 20 |
-| 90d | 2026-09-02 | 1 | 3 | 3 | 7 | 6 | 20 |
-| last180d | 2026-06-04 | 2 | 5 | 4 | 14 | 8 | 65 |
-| 360d | 2025-12-06 | 4 | 12 | 8 | 27 | 12 | 114 |
-| last720d | 2024-12-11 | 5 | 16 | 8 | 42 | 13 | 141 |
+| 30d | 2026-11-03 | 1 | 2 | 1 | 6 | 4 | 19 |
+| last60d | 2026-10-04 | 1 | 3 | 2 | 7 | 5 | 20 |
+| 90d | 2026-09-04 | 1 | 3 | 3 | 8 | 6 | 20 |
+| last180d | 2026-06-06 | 2 | 5 | 4 | 15 | 8 | 65 |
+| 360d | 2025-12-08 | 4 | 12 | 8 | 28 | 10 | 114 |
+| last720d | 2024-12-13 | 5 | 16 | 8 | 43 | 13 | 141 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [age-v1.4.0-darwin-amd64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz) | 18.5 MiB | `native/darwin/x64` |
+| [age-v1.4.0-darwin-amd64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz.proof) | 1.9 KiB | `native/darwin/x64` |
 | [age-v1.4.0-darwin-arm64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz) | 17.3 MiB | `native/darwin/arm64` |
+| [age-v1.4.0-darwin-arm64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz.proof) | 1.9 KiB | `native/darwin/arm64` |
 | [age-v1.4.0-freebsd-amd64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz) | 17.9 MiB | `native/linux/x64` |
+| [age-v1.4.0-freebsd-amd64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz.proof) | 1.9 KiB | `other` |
 | [age-v1.4.0-linux-amd64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz) | 18.5 MiB | `native/linux/x64` |
+| [age-v1.4.0-linux-amd64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz.proof) | 1.9 KiB | `native/linux/x64` |
 | [age-v1.4.0-linux-arm.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz) | 18.2 MiB | `native/linux/arm` |
+| [age-v1.4.0-linux-arm.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz.proof) | 1.9 KiB | `native/linux/arm` |
 | [age-v1.4.0-linux-arm64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz) | 17.0 MiB | `native/linux/arm64` |
+| [age-v1.4.0-linux-arm64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz.proof) | 1.9 KiB | `native/linux/arm64` |
 | [age-v1.4.0-source.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz) | 2.3 MiB | `native/unknown` |
+| [age-v1.4.0-source.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz.proof) | 1.9 KiB | `other` |
 | [age-v1.4.0-windows-amd64.zip](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip) | 19.3 MiB | `native/win/x64` |
+| [age-v1.4.0-windows-amd64.zip.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip.proof) | 1.9 KiB | `native/win/x64` |
 | [age-v1.4.0-windows-arm64.zip](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip) | 17.6 MiB | `native/win/arm64` |
+| [age-v1.4.0-windows-arm64.zip.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip.proof) | 1.7 KiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -88,4 +97,4 @@ Install metadata for age lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:59:10Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:06:26Z._

@@ -44,40 +44,49 @@ x install age
 
 - **最新版本**: `v1.4.0` (2026-12-01)
 - **最近提交**: 2026-12-01
-- **Release 含资产**: 9 个
+- **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 24,595 · **Fork**: 696 · **开放 issue**: 246 · **贡献者**: 68
+- **Star**: 24,624 · **Fork**: 697 · **开放 issue**: 247 · **贡献者**: 68
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 94 · **开放 PR**: 9 · **已关闭 issue**: 228 · **开放 issue**: 18 · **提交数**: 451
+- **发布数**: 20 · **已合并 PR**: 94 · **开放 PR**: 9 · **已关闭 issue**: 229 · **开放 issue**: 18 · **提交数**: 451
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 2 | 1 | 5 | 4 | 19 |
-| last60d | 2026-10-02 | 1 | 3 | 2 | 6 | 5 | 20 |
-| 90d | 2026-09-02 | 1 | 3 | 3 | 7 | 6 | 20 |
-| last180d | 2026-06-04 | 2 | 5 | 4 | 14 | 8 | 65 |
-| 360d | 2025-12-06 | 4 | 12 | 8 | 27 | 12 | 114 |
-| last720d | 2024-12-11 | 5 | 16 | 8 | 42 | 13 | 141 |
+| 30d | 2026-11-03 | 1 | 2 | 1 | 6 | 4 | 19 |
+| last60d | 2026-10-04 | 1 | 3 | 2 | 7 | 5 | 20 |
+| 90d | 2026-09-04 | 1 | 3 | 3 | 8 | 6 | 20 |
+| last180d | 2026-06-06 | 2 | 5 | 4 | 15 | 8 | 65 |
+| 360d | 2025-12-08 | 4 | 12 | 8 | 28 | 10 | 114 |
+| last720d | 2024-12-13 | 5 | 16 | 8 | 43 | 13 | 141 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [age-v1.4.0-darwin-amd64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz) | 18.5 MiB | `native/darwin/x64` |
+| [age-v1.4.0-darwin-amd64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-amd64.tar.gz.proof) | 1.9 KiB | `native/darwin/x64` |
 | [age-v1.4.0-darwin-arm64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz) | 17.3 MiB | `native/darwin/arm64` |
+| [age-v1.4.0-darwin-arm64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-darwin-arm64.tar.gz.proof) | 1.9 KiB | `native/darwin/arm64` |
 | [age-v1.4.0-freebsd-amd64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz) | 17.9 MiB | `native/linux/x64` |
+| [age-v1.4.0-freebsd-amd64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-freebsd-amd64.tar.gz.proof) | 1.9 KiB | `other` |
 | [age-v1.4.0-linux-amd64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz) | 18.5 MiB | `native/linux/x64` |
+| [age-v1.4.0-linux-amd64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-amd64.tar.gz.proof) | 1.9 KiB | `native/linux/x64` |
 | [age-v1.4.0-linux-arm.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz) | 18.2 MiB | `native/linux/arm` |
+| [age-v1.4.0-linux-arm.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm.tar.gz.proof) | 1.9 KiB | `native/linux/arm` |
 | [age-v1.4.0-linux-arm64.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz) | 17.0 MiB | `native/linux/arm64` |
+| [age-v1.4.0-linux-arm64.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-linux-arm64.tar.gz.proof) | 1.9 KiB | `native/linux/arm64` |
 | [age-v1.4.0-source.tar.gz](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz) | 2.3 MiB | `native/unknown` |
+| [age-v1.4.0-source.tar.gz.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-source.tar.gz.proof) | 1.9 KiB | `other` |
 | [age-v1.4.0-windows-amd64.zip](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip) | 19.3 MiB | `native/win/x64` |
+| [age-v1.4.0-windows-amd64.zip.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-amd64.zip.proof) | 1.9 KiB | `native/win/x64` |
 | [age-v1.4.0-windows-arm64.zip](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip) | 17.6 MiB | `native/win/arm64` |
+| [age-v1.4.0-windows-arm64.zip.proof](https://github.com/FiloSottile/age/releases/download/v1.4.0/age-v1.4.0-windows-arm64.zip.proof) | 1.7 KiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -88,4 +97,4 @@ age 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:59:12Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:06:27Z._
