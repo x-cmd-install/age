@@ -30,8 +30,8 @@ Overall score: **5.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,024 · **Forks**: 716 · **Open issues**: 249 · **Contributors**: 68
+- **Stars**: 25,036 · **Forks**: 718 · **Open issues**: 249 · **Contributors**: 68
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 2 | 5 | 7 | 3 | 19 |
-| last60d | 2026-10-23 | 1 | 2 | 5 | 10 | 3 | 19 |
-| 90d | 2026-09-23 | 1 | 3 | 6 | 11 | 4 | 20 |
-| last180d | 2026-06-25 | 2 | 5 | 9 | 18 | 6 | 65 |
-| 360d | 2025-12-27 | 4 | 12 | 12 | 31 | 6 | 73 |
-| last720d | 2025-01-01 | 4 | 16 | 12 | 46 | 11 | 139 |
+| 30d | 2026-11-23 | 1 | 2 | 5 | 7 | 3 | 19 |
+| last60d | 2026-10-24 | 1 | 2 | 5 | 10 | 3 | 19 |
+| 90d | 2026-09-24 | 1 | 3 | 6 | 11 | 4 | 20 |
+| last180d | 2026-06-26 | 2 | 5 | 9 | 18 | 6 | 65 |
+| 360d | 2025-12-28 | 3 | 12 | 12 | 30 | 6 | 73 |
+| last720d | 2025-01-02 | 4 | 16 | 12 | 46 | 11 | 139 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for age lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:43:31Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:07:36Z._
