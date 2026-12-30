@@ -30,8 +30,8 @@ Overall score: **5.8 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,141 · **Forks**: 719 · **Open issues**: 249 · **Contributors**: 67
+- **Stars**: 25,163 · **Forks**: 721 · **Open issues**: 249 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 94 · **Open PRs**: 14 · **Closed issues**: 233 · **Open issues**: 16 · **Commits**: 451
+- **Releases**: 20 · **Merged PRs**: 94 · **Open PRs**: 15 · **Closed issues**: 233 · **Open issues**: 16 · **Commits**: 451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 5 | 2 | 2 | 0 |
-| last60d | 2026-10-30 | 1 | 2 | 6 | 10 | 3 | 19 |
-| 90d | 2026-09-30 | 1 | 3 | 7 | 11 | 4 | 20 |
-| last180d | 2026-07-02 | 2 | 5 | 10 | 17 | 5 | 65 |
-| 360d | 2026-01-03 | 2 | 11 | 13 | 28 | 6 | 73 |
-| last720d | 2025-01-08 | 4 | 16 | 13 | 46 | 11 | 139 |
+| 30d | 2026-11-30 | 1 | 0 | 6 | 2 | 2 | 0 |
+| last60d | 2026-10-31 | 1 | 2 | 7 | 10 | 3 | 19 |
+| 90d | 2026-10-01 | 1 | 3 | 8 | 11 | 4 | 20 |
+| last180d | 2026-07-03 | 2 | 5 | 11 | 17 | 5 | 65 |
+| 360d | 2026-01-04 | 2 | 11 | 14 | 28 | 6 | 73 |
+| last720d | 2025-01-09 | 4 | 16 | 14 | 46 | 11 | 139 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for age lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:01Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:04:08Z._

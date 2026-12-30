@@ -30,8 +30,8 @@ x install age
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 2/28 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -48,22 +48,22 @@ x install age
 
 ## 流行度
 
-- **Star**: 25,141 · **Fork**: 719 · **开放 issue**: 249 · **贡献者**: 67
+- **Star**: 25,163 · **Fork**: 721 · **开放 issue**: 249 · **贡献者**: 67
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 94 · **开放 PR**: 14 · **已关闭 issue**: 233 · **开放 issue**: 16 · **提交数**: 451
+- **发布数**: 20 · **已合并 PR**: 94 · **开放 PR**: 15 · **已关闭 issue**: 233 · **开放 issue**: 16 · **提交数**: 451
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 5 | 2 | 2 | 0 |
-| last60d | 2026-10-30 | 1 | 2 | 6 | 10 | 3 | 19 |
-| 90d | 2026-09-30 | 1 | 3 | 7 | 11 | 4 | 20 |
-| last180d | 2026-07-02 | 2 | 5 | 10 | 17 | 5 | 65 |
-| 360d | 2026-01-03 | 2 | 11 | 13 | 28 | 6 | 73 |
-| last720d | 2025-01-08 | 4 | 16 | 13 | 46 | 11 | 139 |
+| 30d | 2026-11-30 | 1 | 0 | 6 | 2 | 2 | 0 |
+| last60d | 2026-10-31 | 1 | 2 | 7 | 10 | 3 | 19 |
+| 90d | 2026-10-01 | 1 | 3 | 8 | 11 | 4 | 20 |
+| last180d | 2026-07-03 | 2 | 5 | 11 | 17 | 5 | 65 |
+| 360d | 2026-01-04 | 2 | 11 | 14 | 28 | 6 | 73 |
+| last720d | 2025-01-09 | 4 | 16 | 14 | 46 | 11 | 139 |
 
 ## Release 资产
 
@@ -97,4 +97,4 @@ age 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:48:01Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:04:08Z._
